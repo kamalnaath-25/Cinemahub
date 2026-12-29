@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineHub - Movie World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 CineHub</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#theatres">Theatres</a>
+        <a href="#booking">Book Tickets</a>
+        <a href="#poster">Poster Maker</a>
+        <a href="#reviews">Reviews</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to CineHub</h2>
+    <p>Your World of Movies Begins Here!</p>
+    <a href="#movies" class="btn">Explore Movies</a>
+</section>
+
+<section id="movies">
+    <h2>Latest Movies</h2>
+    <div class="movie-container" id="movieList"></div>
+</section>
+
+<section id="theatres">
+    <h2>Find Your Theatre</h2>
+
+    <div class="theatre">
+        <h3>Ajantha Cinemas</h3>
+        <p>Movie: Leo</p>
+        <p>Show Time: 10:00 AM | 2:00 PM | 6:00 PM</p>
+        <p>Location: Karur</p>
+    </div>
+
+    <div class="theatre">
+        <h3>Kalaiarangam Cinemas</h3>
+        <p>Movie: Jailer</p>
+        <p>Show Time: 11:00 AM | 3:00 PM | 7:00 PM</p>
+        <p>Location: Karur</p>
+    </div>
+
+    <div class="theatre">
+        <h3>Thinnappa Cinemas</h3>
+        <p>Movie: Vikram</p>
+        <p>Show Time: 10:30 AM | 2:30 PM | 6:30 PM</p>
+        <p>Location: Karur</p>
+    </div>
+</section>
+
+<section id="booking">
+    <h2>Book Your Tickets</h2>
+
+    <div class="booking-box">
+        <form id="bookingForm">
+            <label>Select Movie</label>
+            <select id="movie" required>
+                <option value="">Choose Movie</option>
+                <option>Leo</option>
+                <option>Jailer</option>
+                <option>Vikram</option>
+                <option>Master</option>
+            </select>
+
+            <label>Select Theatre</label>
+            <select id="theatre" required>
+                <option value="">Choose Theatre</option>
+                <option>Ajantha Cinemas</option>
+                <option>Kalaiarngam Cinemas</option>
+                <option>Thinnappa Cinemas</option>
+            </select>
+
+            <label>Select Date</label>
+            <input type="date" id="date" required>
+
+            <label>Select Show Time</label>
+            <select id="time" required>
+                <option value="">Choose Time</option>
+                <option>10:00 AM</option>
+                <option>2:00 PM</option>
+                <option>6:00 PM</option>
+                <option>10:00 PM</option>
+            </select>
+
+            <label>Number of Tickets</label>
+            <input type="number" id="tickets" min="1" max="10" required>
+
+            <button type="submit">Book Now</button>
+        </form>
+
+        <p id="bookingResult"></p>
+    </div>
+</section>
+
+<section id="poster">
+    <h2>Create Your Own Movie Poster</h2>
+
+    <div class="booking-box">
+        <input type="text" id="posterTitle"
+               placeholder="Enter Movie Name">
+
+        <input type="text" id="posterTagline"
+               placeholder="Enter Movie Tagline">
+
+        <button onclick="createPoster()">Create Poster</button>
+
+        <div class="poster-preview" id="posterPreview">
+            <h1 id="previewTitle">YOUR MOVIE</h1>
+            <p id="previewTagline">Your tagline here</p>
+            <h3>CINEHUB ORIGINAL</h3>
+        </div>
+    </div>
+</section>
+
+<section id="reviews">
+    <h2>Movie Reviews</h2>
+
+    <div class="booking-box">
+        <form id="reviewForm">
+            <input type="text" id="reviewName"
+                   placeholder="Your Name" required>
+
+            <select id="reviewMovie" required>
+                <option value="">Select Movie</option>
+                <option>Leo</option>
+                <option>Jailer</option>
+                <option>Vikram</option>
+                <option>Master</option>
+            </select>
+
+            <select id="rating" required>
+                <option value="">Give Rating</option>
+                <option>⭐</option>
+                <option>⭐⭐</option>
+                <option>⭐⭐⭐</option>
+                <option>⭐⭐⭐⭐</option>
+                <option>⭐⭐⭐⭐⭐</option>
+            </select>
+
+            <textarea id="reviewText"
+                      placeholder="Write your review..."
+                      required></textarea>
+
+            <button type="submit">Submit Review</button>
+        </form>
+
+        <div id="reviewList"></div>
+    </div>
+</section>
+
+<footer>
+    <h3>🎬 CineHub</h3>
+    <p>Enjoy Movies. Enjoy Entertainment.</p>
+    <p>© 2026 CineHub. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

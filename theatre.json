@@ -1,0 +1,15 @@
+
+[
+  {
+    "id": 1,
+    "name": "City Cinemas",
+    "location": "Thanjavur",
+    "shows": ["10:00 AM", "2:00 PM", "6:00 PM"]
+  },
+  {
+    "id": 2,
+    "name": "Grand Screen",
+    "location": "Thanjavur",
+    "shows": ["11:00 AM", "3:00 PM", "7:00 PM"]
+  }
+]
